@@ -1,17 +1,15 @@
 # MiraRedeem
 
-## Downloads by server version
+## Downloads and compatibility
 
-| Paper target | Java | JAR | Download |
+| Server target | Java | Final JAR name | Download |
 | --- | --- | --- | --- |
-| **1.18.2** | 17 | `MiraRedeem_1.18.2.jar` | [Download legacy JAR](https://github.com/FiveSOCE/Mira-Redeem/releases/download/dev-1.18.2/MiraRedeem_1.18.2.jar) |
-| **1.21.11–26.2** | Java 21 baseline; newer server may need Java 25 | `MiraRedeem_1.21.11-26.2.jar` | [Download modern JAR](https://github.com/FiveSOCE/Mira-Redeem/releases/download/compat-modern-1.21.11-26.2/MiraRedeem_1.21.11-26.2.jar) |
+| **Paper 1.18.2** | 17 | `MiraRedeem_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Mira-Redeem/releases/download/dev-1.18.2/MiraRedeem_1.18.2.jar) |
+| **Paper 1.21.11–26.2** | Java 21 baseline; Paper 26.2 may require Java 25 | `MiraRedeem_1.21.11-26.2.jar` | [Download modern JAR](https://github.com/FiveSOCE/Mira-Redeem/releases/download/compat-modern-1.21.11-26.2/MiraRedeem_1.21.11-26.2.jar) |
 
-Both version-named GitHub release assets have passed CI and been verified. **Intermediate Paper 1.19–1.21.10 and live-server feature parity are not yet certified.** Install only one version-specific JAR.
+Install only one versioned JAR. Release assets are published; complete in-game compatibility is not implied by compilation.
 
 [Legacy source](https://github.com/FiveSOCE/Mira-Redeem/tree/compat/1.18.2) · [Modern source](https://github.com/FiveSOCE/Mira-Redeem) · [All releases](https://github.com/FiveSOCE/Mira-Redeem/releases)
-
-MiraRedeem issues cryptographically signed, single-use physical vouchers for server rewards. It validates the item and signature before running configured console commands and consuming exactly one voucher.
 
 ## Dependencies
 
