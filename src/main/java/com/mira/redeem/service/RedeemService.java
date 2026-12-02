@@ -44,8 +44,8 @@ public final class RedeemService {
 
     public RedeemService(MiraRedeemPlugin plugin) {
         this.plugin = plugin;
-        this.redeemIdKey = new NamespacedKey(plugin, "redeem_id");
-        this.signatureKey = new NamespacedKey(plugin, "signature");
+        this.redeemIdKey = new NamespacedKey("miraredeem", "redeem_id");
+        this.signatureKey = new NamespacedKey("miraredeem", "signature");
     }
 
     public void reload() {
@@ -106,7 +106,7 @@ public final class RedeemService {
             configured = Base64.getEncoder().encodeToString(generated);
             plugin.getConfig().set("security.signing-secret", configured);
             plugin.saveConfig();
-            plugin.getLogger().info("Generated MiraRedeem signing secret.");
+            plugin.getLogger().info("Generated ValkyriaRedeem signing secret.");
         }
 
         try {
