@@ -1,18 +1,19 @@
-name: MiraRedeem
+name: ValkyriaRedeem
+provides: [MiraRedeem]
 version: 0.1.3
-main: com.mira.redeem.MiraRedeemPlugin
+main: com.valkyria.redeem.ValkyriaRedeemPlugin
 api-version: '1.21'
 authors: [FiveS]
-description: Secure one-time redeemable items for the Mira plugin ecosystem.
+description: Secure one-time redeemable items for Project Valkyria.
 softdepend: [LuckPerms]
 
 commands:
-  miraredeem:
-    description: MiraRedeem administration command.
+  valkyriaredeem:
+    description: ValkyriaRedeem administration command.
     usage: /miraredeem <give|list|reload>
-    aliases: [mredeem]
+    aliases: [miraredeem, mredeem]
 
 permissions:
   miraredeem.admin:
-    description: Allows MiraRedeem administration commands.
+    description: Allows ValkyriaRedeem administration commands.
     default: op
