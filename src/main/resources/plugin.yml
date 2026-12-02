@@ -17,3 +17,8 @@ permissions:
   miraredeem.admin:
     description: Allows ValkyriaRedeem administration commands.
     default: op
+  valkyriaredeem.admin:
+    description: Project Valkyria permission compatibility alias.
+    default: op
+    children:
+      miraredeem.admin: true
