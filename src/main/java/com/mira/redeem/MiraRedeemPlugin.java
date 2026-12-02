@@ -7,11 +7,12 @@ import com.mira.redeem.service.RedeemService;
 import org.bukkit.command.PluginCommand;
 import org.bukkit.plugin.java.JavaPlugin;
 
-public final class MiraRedeemPlugin extends JavaPlugin {
+public class MiraRedeemPlugin extends JavaPlugin {
     private RedeemService redeemService;
 
     @Override
     public void onEnable() {
+        ValkyriaDataMigration.migrate(this, "MiraRedeem");
         saveDefaultConfig();
 
         redeemService = new RedeemService(this);
@@ -20,7 +21,7 @@ public final class MiraRedeemPlugin extends JavaPlugin {
         getServer().getPluginManager().registerEvents(new RedeemListener(this, redeemService), this);
         getServer().getPluginManager().registerEvents(new ProtectionListener(redeemService), this);
 
-        PluginCommand command = getCommand("miraredeem");
+        PluginCommand command = getCommand("valkyriaredeem");
         if (command == null) {
             throw new IllegalStateException("miraredeem command missing from plugin.yml");
         }
