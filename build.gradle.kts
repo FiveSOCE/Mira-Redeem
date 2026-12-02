@@ -2,7 +2,7 @@ plugins {
     java
 }
 
-group = "com.mira"
+group = "com.valkyria"
 version = "0.1.3"
 
 repositories {
@@ -29,5 +29,5 @@ tasks.withType<JavaCompile>().configureEach {
 }
 
 tasks.jar {
-    archiveFileName.set("MiraRedeem_1.21.11-26.2.jar")
+    archiveFileName.set("ValkyriaRedeem_1.21.11-26.3.jar")
 }
