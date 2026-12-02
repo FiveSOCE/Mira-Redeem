@@ -9,7 +9,7 @@ messages:
   unknown-redeem: "&cUnknown redeem id: &f%redeem%"
   player-not-found: "&cPlayer not found: &f%player%"
   given: "&aGave &f%amount%x &a%redeem% &ato &f%player%&a."
-  reloaded: "&aMiraRedeem reloaded."
+  reloaded: "&aValkyriaRedeem reloaded."
   rank-unavailable: "&cRank vouchers are temporarily unavailable because LuckPerms is not loaded. Your voucher was not consumed."
   rank-track-missing: "&cRank voucher configuration error: track &f%track% &cdoes not exist. Your voucher was not consumed."
   rank-target-missing: "&cRank voucher configuration error: &f%rank% &cis not on track &f%track%&c. Your voucher was not consumed."
